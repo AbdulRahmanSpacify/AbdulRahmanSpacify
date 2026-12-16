@@ -1,86 +1,188 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Abdul%20Rahman&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20AI%20Integration%20Enthusiast&descAlignY=58&descSize=20" />
+# 🛒 Ration Express
+### Royal Punjab Ration, Rider & Admin Suite
  
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=2C5364&center=true&vCenter=true&width=600&lines=Building+clean%2C+modern+web+experiences;Integrating+AI+into+real+products;Always+learning%2C+always+shipping" />
+**A full-stack grocery delivery platform built for Punjab, Pakistan — order your monthly ration online, track it live, and get it delivered by a rider to your doorstep.**
  
-</div>
- 
-<br>
- 
-## 👋 About Me
- 
-I'm **Abdul Rahman**, an **18-year-old Computer Science student** and **Frontend Developer**, focused on building clean, responsive, and user-friendly web interfaces — with a growing specialty in **integrating AI into web products**. I'm a **learner at heart**, constantly exploring new tools and technologies as I grow in this field.
- 
-- 🎨 I enjoy turning designs into pixel-perfect, responsive UI
-- 🤖 I build AI-powered features into web apps (chat interfaces, smart tools, API-driven automation)
-- 🌱 Currently learning and deepening my skills in React, Tailwind CSS, and full-stack development
-- 📍 Based in Pakistan
-- ⚡ Fun fact: I like keeping my code as clean as my UI
- 
-<br>
- 
-## 🧰 Tech Stack & Tools
- 
-<div align="center">
- 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/status-in%20development-yellow)
+![Region](https://img.shields.io/badge/region-Punjab%2C%20Pakistan-green)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Made with](https://img.shields.io/badge/made%20with-HTML%2FCSS%2FJS-orange)
  
 </div>
  
-<br>
+---
  
-## 📊 GitHub Stats
+## 📖 Table of Contents
+ 
+- [About the Project](#-about-the-project)
+- [Key Features](#-key-features)
+- [Tech Stack](#-tech-stack)
+- [System Roles](#-system-roles)
+- [Project Roadmap](#-project-roadmap)
+- [Screenshots](#-screenshots)
+- [Getting Started](#-getting-started)
+- [Folder Structure](#-folder-structure)
+- [Future Scope](#-future-scope)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Author](#-author)
+ 
+---
+ 
+## 📌 About the Project
+ 
+**Ration Express** is a city-wise grocery delivery web application designed for households across **Punjab, Pakistan**, starting with core cities and expanding to smaller towns. Customers can create an account, build a **monthly ration list**, place an order, and have it delivered by an assigned rider — with full order tracking from checkout to doorstep.
+ 
+The idea behind Ration Express is simple: in most Pakistani households, monthly grocery (ration) shopping is repetitive — the same list, the same items, every month. Instead of re-shopping from scratch each time, Ration Express lets a customer save their ration list once and reorder it in a couple of taps, while a rider takes care of getting it to their door.
+ 
+This project is being built as a **full-stack learning project** — a hands-on way to apply web development skills to a real, practical problem instead of a toy example. It started as a front-end prototype (`Ration Express — Royal Punjab Ration, Rider & Admin Suite`) and is now being rebuilt into a proper full-stack system (`v2.5`) with a real backend, database, and three connected roles: **Customer**, **Rider**, and **Super Admin**.
+ 
+The platform is being built in **phases**: the current version is a working prototype covering the shopping flow, saved ration lists, rider/order tracking, and a super admin dashboard. It is being upgraded toward a production-grade system with a real backend, database, payments, and live GPS tracking.
+ 
+> 🎯 **Mission:** Make monthly grocery shopping effortless for Pakistani households by combining a simple ordering experience with reliable, trackable delivery.
+ 
+---
+ 
+## ✨ Key Features
+ 
+### Current (Prototype)
+- 🔐 **User Accounts** — signup, login, and profile management with OTP verification
+- 🛍️ **Shop** — browse and add grocery items to cart
+- 📋 **Saved Lists** — create and reuse a **monthly ration list** instead of reordering from scratch
+- 🚴 **Rider & Orders Tracking** — view assigned rider and order status
+- 🛠️ **Super Admin Dashboard** — manage products, orders, and users from a central panel
+ 
+### Planned (Advanced Build)
+- 🗄️ Real backend with a persistent database (orders, users, inventory)
+- 💳 Real payment gateway integration
+- 📍 Live GPS order tracking for riders
+- 📊 Admin analytics dashboard (sales, demand trends, top products)
+- 👥 Multi-admin roles (super admin, city admin, inventory manager)
+- 📱 Dedicated rider app/interface
+- ⭐ Customer reviews & ratings for products and riders
+- 🔁 Auto-reorder / subscription-based monthly ration
+- 📲 Progressive Web App (PWA) support — installable, works offline-ready
+ 
+---
+ 
+## 🧰 Tech Stack
+ 
+| Layer | Technology |
+|---|---|
+| **Frontend** | HTML5, CSS3, JavaScript, Bootstrap |
+| **Backend** | Node.js, Python, PHP *(phase-dependent)* |
+| **Database** | MySQL / MariaDB *(planned)* |
+| **Hosting (Free Tier)** | GitHub Pages / Netlify / Vercel *(frontend)*, free Node.js / PHP hosting *(backend)* |
+| **Other** | OTP verification, GPS APIs, Payment Gateway *(planned)* |
+ 
+---
+ 
+## 👤 System Roles
+ 
+| Role | Capabilities |
+|---|---|
+| **Customer** | Sign up/login, browse shop, build monthly ration list, place orders, track delivery |
+| **Rider** | View assigned orders, update delivery status |
+| **Super Admin** | Manage products, users, orders, and (planned) city-wise operations and analytics |
+ 
+---
+ 
+## 🗺️ Project Roadmap
+ 
+- [x] **Phase 1:** Prototype UI — Shop, Saved Lists, Rider/Order Tracking, Super Admin Dashboard, Profile/OTP
+- [ ] **Phase 2:** Real backend + database integration
+- [ ] **Phase 3:** Real OTP, payment gateway, and GPS tracking
+- [ ] **Phase 4:** Admin analytics + multi-admin roles
+- [ ] **Phase 5:** Rider app, reviews/ratings, auto-reorder & subscriptions
+- [ ] **Phase 6:** PWA conversion + full city-wise rollout across Punjab
+ 
+---
+ 
+## 🖼️ Screenshots
  
 <div align="center">
  
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdulRahmanSpacify&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulRahmanSpacify&layout=compact&theme=tokyonight&hide_border=true" />
+### 📱 Mobile Experience
+<img src="./screenshots/mobile-mockup.jpg" alt="Ration Express — mobile app mockup" width="380" />
  
-<br>
- 
-<img src="https://streak-stats.demolab.com/?user=AbdulRahmanSpacify&theme=tokyonight&hide_border=true" />
+### 💻 Desktop / Admin Experience
+<img src="./screenshots/desktop-mockup.jpg" alt="Ration Express — desktop dashboard mockup" width="700" />
  
 </div>
  
-<br>
+> _Mockups generated to showcase the Android and desktop experience. Save your actual images at the paths below (file names matter — the embeds above point to these exact paths):_
  
-## 🏆 Trophies
+```
+/screenshots
+  ├── mobile-mockup.jpg
+  └── desktop-mockup.jpg
+```
  
-<div align="center">
+---
  
-<img src="https://github-profile-trophy.vercel.app/?username=AbdulRahmanSpacify&theme=tokyonight&no-frame=true&row=1&column=6" />
+## 🚀 Getting Started
  
-</div>
+### Prerequisites
+- A modern web browser
+- [Git](https://git-scm.com/) installed
+- *(For backend phases)* Node.js LTS or PHP + a local server (e.g. XAMPP)
  
-<br>
+### Installation
  
-## 🌐 Connect With Me
+```bash
+# Clone the repository
+git clone https://github.com/AbdulRahmanSpacify/ration-express.git
  
-<div align="center">
+# Move into the project folder
+cd ration-express
  
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/AbdulRahmanSpacify)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdulRahmanSpacify)
+# Open index.html in your browser (prototype phase)
+# or run the backend server once added (phase-dependent)
+```
  
-</div>
+---
  
-<br>
+## 📁 Folder Structure
  
-<div align="center">
+```
+ration-express/
+├── index.html
+├── /css
+├── /js
+├── /assets
+├── /screenshots
+└── README.md
+```
  
-![Profile Views](https://komarev.com/ghpvc/?username=AbdulRahmanSpacify&color=2c5364&style=for-the-badge&label=PROFILE+VIEWS)
+> _Structure will expand as backend, database, and rider-app modules are added in later phases._
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" />
+---
+ 
+## 🔭 Future Scope
+ 
+Ration Express aims to grow beyond a single-city prototype into a **province-wide grocery delivery network**, with scalable backend architecture, real-time logistics, and a sustainable business model for local grocery partners and riders across Punjab.
+ 
+---
+ 
+## 🤝 Contributing
+ 
+This is currently a personal solo project under active development. Suggestions and feedback are welcome via [Issues](https://github.com/AbdulRahmanSpacify/ration-express/issues).
+ 
+---
+ 
+## 📄 License
+ 
+This project is licensed under the **MIT License** — see the `LICENSE` file for details.
+ 
+---
+ 
+## 👨‍💻 Author
+ 
+**Abdul Rahman**
+Full-Stack Web Developer | AIOU FA Student | Punjab, Pakistan
+🔗 [GitHub](https://github.com/AbdulRahmanSpacify)
  
 </div>
  
