@@ -42,9 +42,15 @@ I'm **Abdul Rahman**, an **18-year-old Computer Science student** and **Frontend
  
 ## 📂 Featured Projects
  
-### 🛒 [Ration Express](https://github.com/AbdulRahmanSpacify) — Grocery Delivery Platform
+### 🛒 Ration Express — Grocery Delivery Platform
 A city-wise grocery delivery web app for Punjab, Pakistan — customers save a monthly ration list, a rider delivers it, and a super admin manages everything from one dashboard.
- 
+
+<p>
+  <a href="https://ration-express-25.vercel.app" target="_blank" rel="noopener noreferrer"><strong>🔗 View Live Demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/AbdulRahmanSpacify" target="_blank" rel="noopener noreferrer"><strong>💻 View Repository</strong></a>
+</p>
+
 **Files created:** `index.html` · `/css` · `/js` · `/assets` · `README.md`
 **Built with:** ~90% AI-assisted, with virtually zero manual coding
  
@@ -99,4 +105,3 @@ A city-wise grocery delivery web app for Punjab, Pakistan — customers save a m
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" />
  
 </div>
- 
